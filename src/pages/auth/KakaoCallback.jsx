@@ -47,7 +47,7 @@ export const KakaoCallback = () => {
         ? "Kakao sign-in failed. Please try again."
         : "카카오 로그인에 실패했습니다. 다시 시도해 주세요.";
     }
-    if (expectedState && returnedState !== expectedState) {
+    if (!expectedState || returnedState !== expectedState) {
       return locale === "en"
         ? "Kakao sign-in request validation failed. Please try again."
         : "카카오 로그인 요청 검증에 실패했습니다. 다시 시도해 주세요.";
